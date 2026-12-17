@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <path d="M0 0h256v512H112A112 112 0 0 1 0 400z" fill="#1D4ED8"/>
+  <path d="M256 0h144a112 112 0 0 1 112 112v288a112 112 0 0 1-112 112H256z" fill="#DC2626"/>
+  <circle cx="256" cy="256" r="150" fill="#0F172A"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="132" font-weight="900" fill="#FACC15">TKD</text>
+</svg>
